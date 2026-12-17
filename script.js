@@ -23,7 +23,7 @@ const INVITE_CONFIG = {
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Indiranagar+Bengaluru',
 
   // [SAMPLE] WhatsApp RSVP Number (country code + digits only, no '+' or spaces)
-  whatsappPhone: '919876543210',
+  whatsappPhone: '919875112820',
 
   // [OPTIONAL] Leave empty ('') to hide the gift registry button, or paste a valid URL
   giftRegistryUrl: '',
